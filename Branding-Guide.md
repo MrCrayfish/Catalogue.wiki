@@ -1,0 +1,26 @@
+# Custom Branding Guide
+
+This guide will walk you through the process of adding your own custom branding, ensuring your mod stands out with a custom icon, banner, and background.
+
+## Icon 
+The icon is displayed next to your mod’s name in the scroll list. Since it is drawn at a small size, the optimal resolution for the icon is `64x64` pixels. However the icon can be up to a maximum of `256x256` pixels. The icon must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/icon.png` and specify the path to the icon in the metadata of your mod. 
+
+**Fabric:** 
+
+Merge the following into your `fabric.mod.json` and replace `<mod_id>` with your mod id. An example can be found [here](https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished/blob/1.21.4/fabric/src/main/resources/fabric.mod.json#L14).
+```json
+{
+    "icon": "assets/<mod_id>/icon.png",
+}
+```
+
+**NeoForge:** 
+
+Append the following to the bottom of your `neoforge.mods.toml` and replace `<mod_id>` with your mod id. An example can be found [here](https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished/blob/1.21.4/neoforge/src/main/resources/META-INF/neoforge.mods.toml#L44).
+```toml
+[modproperties.<mod_id>]
+catalogueImageIcon = "assets/<mod_id>/icon.png"
+```
+
+
+WIP
