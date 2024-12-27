@@ -1,5 +1,3 @@
-# Custom Branding Guide
-
 This guide will walk you through the process of adding your own custom branding, ensuring your mod stands out with a custom icon, banner, and background.
 
 ## Icon 
