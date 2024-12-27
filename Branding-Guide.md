@@ -29,7 +29,9 @@ catalogueImageIcon = "assets/<mod_id>/icon.png"
 
 ![processed_image](https://github.com/user-attachments/assets/5bdb8b74-c41a-439f-acca-1f51f6c4372a)
 
-The banner is a image that is shown at the top of the details section. It has a maximum size of `1280x256` pixels. Images can be smaller than the maximum size, however they will be scaled (with respect to the aspect ratio) to fill the available area of the banner. The banner must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/banner.png` and specify the path to the banner in the metadata of your mod. 
+The banner is a image that is shown at the top of the details section. It has a maximum size of `1280x256` pixels. Images can be smaller than the maximum size, however they will be scaled (with respect to the aspect ratio) to fill the available area of the banner. The banner must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/banner.png` and specify the path to the banner in the metadata of your mod.
+
+Since this image is quite large, it is recommended to optimise your image to reduce the file size. _Remember to maintain an original copy before optimising._
 
 **Fabric** 
 
