@@ -1,6 +1,6 @@
 This guide will walk you through the process of adding your own custom branding, ensuring your mod stands out with a custom icon, banner, and background.
 
-## Icon 
+## Icons 
 
 ![processed_image](https://github.com/user-attachments/assets/9ae88206-2631-495b-81fc-4738a64c79e1)
 
