@@ -3,7 +3,10 @@
 This guide will walk you through the process of adding your own custom branding, ensuring your mod stands out with a custom icon, banner, and background.
 
 ## Icon 
-The icon is displayed next to your mod’s name in the scroll list. Since it is drawn at a small size, the optimal resolution for the icon is `64x64` pixels. However the icon can be up to a maximum of `256x256` pixels. The icon must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/icon.png` and specify the path to the icon in the metadata of your mod. 
+
+![processed_image](https://github.com/user-attachments/assets/9ae88206-2631-495b-81fc-4738a64c79e1)
+
+The icon is displayed to the left of your mod’s name in the scroll list. Since it is drawn at a small size, the optimal resolution for the icon is `64x64` pixels. However the icon can be up to a maximum of `256x256` pixels. The icon must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/icon.png` and specify the path to the icon in the metadata of your mod. 
 
 **Fabric:** 
 
