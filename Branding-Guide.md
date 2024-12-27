@@ -23,5 +23,4 @@ Append the following to the bottom of your `neoforge.mods.toml` and replace `<mo
 catalogueImageIcon = "assets/<mod_id>/icon.png"
 ```
 
-
-WIP
+**Note:** If your mod does not provide `banner` branding, Catalogue will use the icon as a fallback. Keep in mind that the image will be scaled to fill the height requirement for the banner, so a larger icon (like `128x128`) may be more optimal.
