@@ -53,3 +53,7 @@ Catalogue uses the `logoFile` property defined in `neoforge.mods.toml` for the b
 [[mods]]
 logoFile = "assets/<mod_id>/banner.png"
 ```
+
+## Background
+
+![processed_image](https://github.com/user-attachments/assets/c0b8a02c-babe-492b-a4b3-b9d3814a4e1a)
