@@ -57,3 +57,31 @@ logoFile = "assets/<mod_id>/banner.png"
 ## Background
 
 ![processed_image](https://github.com/user-attachments/assets/c0b8a02c-babe-492b-a4b3-b9d3814a4e1a)
+
+The background is an image that is displayed behind the title and banner of the selected mod. Catalogue adds a fade out effect of the image to allow it to gracefully blend into the description section. The background image must be exactly `512` x `256` pixels. The background must be saved in `PNG` format. Place the image in the resources directory of your mod at `assets/<mod_id>/background.png` and specify the path to the background in the metadata of your mod.
+
+Since this image is quite large, it is recommended to optimise your image to reduce the file size. _Remember to maintain an original copy before optimising._
+
+**Fabric** 
+
+Merge the following into your `fabric.mod.json` at the bottom and replace `<mod_id>` with your mod id. An example can be found [here](https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished/blob/1.21.4/fabric/src/main/resources/fabric.mod.json#L48).
+```json
+{
+    "custom": {
+        "catalogue": {
+            "background": "assets/<mod_id>/background.png"
+        }
+    }
+}
+```
+
+**NeoForge** 
+
+Append the following to the bottom of your neoforge.mods.toml and replace <mod_id> with your mod id. If you already have `[modproperties.<mod_id>]` defined, simply append the `catalogueBackground` property to the bottom. An example can be found [here](https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished/blob/1.21.4/neoforge/src/main/resources/META-INF/neoforge.mods.toml#L45).
+```toml
+[modproperties.<mod_id>]
+catalogueBackground = "assets/<mod_id>/background.png"
+```
+
+## Need Support
+If you are having any trouble with adding custom branding, feel free to reach out on [MrCrayfish's Official Discord](https://discord.gg/mrcrayfish) and post in the `#mod-support` forum.
